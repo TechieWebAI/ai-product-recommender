@@ -16,7 +16,6 @@ npm install
 VITE_OPENROUTER_API_KEY=YOUR_OPENROUTER_API_KEY_HERE
 
 > This key is from **OpenRouter** (free AI API).  
-> Do **not share** your real API key.
 
 3. Run the project:
 
