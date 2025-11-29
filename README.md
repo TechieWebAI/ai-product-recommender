@@ -25,22 +25,6 @@ npm run dev
 5. Type your preference in the box and click **Get Recommendations**  
 
 ---
-
-## **Project Structure**
-
-src/
- ├── components/ProductList.jsx   ← shows recommended products
- ├── api/recommend.js            ← calls AI API
- ├── products.js                 ← sample product data
- ├── App.jsx                     ← main app
- └── main.jsx                    ← renders the app
-.gitignore
-package.json
-README.md
-.env.example
-
----
-
 ## **Sample Inputs**
 
 - "I want a phone under $500"  
